@@ -18,15 +18,12 @@ public class UsingMultipleBrowser {
 
         switch (browser) {
             case "chrome":
-                System.setProperty("webdriver.chrome.driver", "path/to/chromedriver");
                 driver = new ChromeDriver();
                 break;
             case "firefox":
-                System.setProperty("webdriver.gecko.driver", "path/to/geckodriver");
                 driver = new FirefoxDriver();
                 break;
             case "edge":
-                System.setProperty("webdriver.edge.driver", "path/to/msedgedriver");
                 driver = new EdgeDriver();
                 break;
             default:
@@ -35,6 +32,7 @@ public class UsingMultipleBrowser {
         }
 
         driver.get("https://www.google.com");
+        Thread.sleep(10000);
         System.out.println("Browser launched successfully!");
 
         // Close the browser after use
