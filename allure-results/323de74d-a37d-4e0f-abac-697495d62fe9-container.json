@@ -1,0 +1,1 @@
+{"uuid":"323de74d-a37d-4e0f-abac-697495d62fe9","name":"ProjectsSelenium","children":["e20245a4-01ad-4191-be8f-a28e58ead00e"],"befores":[{"name":"openBrowsers","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1773327608826,"stop":1773327611401}],"afters":[],"start":1773327608791,"stop":1773327640409}
