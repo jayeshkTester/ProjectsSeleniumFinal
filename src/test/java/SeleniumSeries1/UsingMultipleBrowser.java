@@ -1,4 +1,4 @@
-package SeleniumBasics;
+package SeleniumSeries1;
 
 import java.util.Scanner;
 import org.openqa.selenium.WebDriver;
